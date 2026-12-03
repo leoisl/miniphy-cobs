@@ -1,7 +1,7 @@
 # miniphy-cobs
 
 Creates and compresses ordered [COBS](https://github.com/iqbal-lab-org/cobs) indexes to later be used by
-[mof-search][1].
+[Phylign][1].
 
 # Dependencies
 
@@ -58,10 +58,10 @@ and take a look at the output files in `sample_data/out`.
 
 ## Creating compressed `COBS` indexes for the 661k high quality genomes
 
-These were the indexes we used in the paper's [mof-search][1], and you can reproduce them as described below. If you
+These were the indexes we used in the paper's [Phylign][1], and you can reproduce them as described below. If you
 just want the indexes, you can download them from 
-https://zenodo.org/record/6845083 and https://zenodo.org/record/6849657
-or just run `make download` in [mof-search][1] root.
+https://doi.org/10.5281/zenodo.6845083 and https://doi.org/10.5281/zenodo.6849657
+or just run `make download` in [Phylign][1] root.
 
 1. Decompress the 661k high quality ordering (the 661k full ordering is also available [here](661k_orderings/661k_phylogenetically_ordered.tar.xz)).
 You can also create your own ordering):
@@ -83,4 +83,23 @@ assemblies_dir: Assemblies
 ```
 Don't forget to configure your `COBS` kmer size and output dir.
 
-[1]: https://github.com/karel-brinda/mof-search
+# Citation
+
+> K. Břinda, L. Lima, S. Pignotti, N. Quinones-Olvera, K. Salikhov, R. Chikhi, G. Kucherov, Z. Iqbal, and M. Baym. **[Efficient and robust search of microbial genomes via phylogenetic compression](https://www.nature.com/articles/s41592-025-02625-2).** *Nature Methods* 22, 692–697 (2025). https://doi.org/10.1038/s41592-025-02625-2
+
+```bibtex
+@article {PhylogeneticCompression,
+   author  = {Karel B{\v r}inda and Leandro Lima and Simone Pignotti
+               and Natalia Quinones-Olvera and Kamil Salikhov and Rayan Chikhi
+               and Gregory Kucherov and Zamin Iqbal and Michael Baym},
+   title   = {Efficient and robust search of microbial genomes via phylogenetic compression},
+   journal = {Nature Methods},
+   volume  = {22},
+   pages   = {692--697},
+   year    = {2025},
+   doi     = {10.1038/s41592-025-02625-2},
+   url     = {https://www.nature.com/articles/s41592-025-02625-2}
+}
+```
+
+[1]: https://github.com/karel-brinda/Phylign
